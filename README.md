@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Resume Screening System
 
 A comprehensive Java-based recruitment management system with AI-powered resume screening capabilities.
@@ -219,3 +220,6 @@ This project is developed for educational purposes.
 ## Support
 
 For issues and questions, please check the troubleshooting section or review the application logs for detailed error information.
+=======
+# AI-Based-Resume-Screening-System
+>>>>>>> a373574b16a40c0781e51d17a0c873a8ee4a4686
